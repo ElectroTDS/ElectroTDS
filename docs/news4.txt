@@ -1,26 +1,25 @@
-TITLE=AI In Mario Kart Is Crazy
-DATE=November 2nd, 2026
+TITLE=Most Successful Week for MKDD Since 2 Years?? 
+DATE=November 30th, 2026
 
 SECTION=Speedruns
 SUBTITLE=Mario Kart: Double Dash!!
-TEXT=4 new prs to report, 2 of which achieved my goals.
-TEXT=Got 2 PRs on Dino Dino Jungle, 3Lap 1:40.715,ranked 3rd, 13/32 god+10 and a 50hz wr. Then got PR on the Flap 32.600, ranked 4th.
-TEXT=Got 2 PRS on Baby Park, 7Lap 1:03.566, ranked 16th. For Flap it was a 50hz PR 8.405.
-TEXT=I also lost a WR Dry Dry Desert Glitch Flap which i Held for 909 days. The new WR is by the legend Cole who now has a WR in 8/10 Mario Kart games.
-TEXT=Now down to 11 WRs, but overall a very nice week for Mario Kart.
+TEXT=5 new PRs and tied for 7th overall.
+TEXT=2 PRs on DK Mountain both being 50hz WRs, 1:41.990 for 6th overall and Flap 33.096 ranked 5th. 
+TEXT=2 PRs on Bowsers Castle, 2:16.550 ranked 5th and 44.581 also ranked 5th plus those are 2 new god+10s i never had before. now have 16/32 half way there.
+TEXT=Cut 40 spots in AF most i cut in a week for a long time.
+
 
 SECTION=Game Completion
-SUBTITLE=Forza Horizon 6
-TEXT=Reached level 54 in Horizon Play!
-SECTION=
+SUBTITLE=Hollow Knight
+TEXT=Now at 61/63 Achievements
+TEXT=Beat the Pantheons and Banished the Grimm Troupe. Just have the speedrun achievements left
 
-SUBTITLE=TUNIC
-TEXT=Went on a tear and got all 36 achievements and Mastered the game.
-TEXT=This is one of the best Zelda clones ive played, very challenging and rewarding.
+SECTION=Terraria
+TEXT=Started playthrough of Terraria which i last played with some friends back in spring.
+TEXT=No new achievements yet but should be some soon. Sitting at 39/137 achievements
+
 
 SECTION=This Weeks Plans
-SECTION=
-TEXT=More work on Link to the Past video.
-TEXT=MKDD will prolly try to reclaim DDD Glitch WR.
-TEXT=More Forza and ARK.
-TEXT=I also might try to Master Hollow Knight.
+TEXT=Work on Link to the Past video. (i need to stop procrastinating 3x).
+TEXT=MKDD idk what tracks
+TEXT=Hollow Knight, ARK, Schedule 1 and Terraria.
