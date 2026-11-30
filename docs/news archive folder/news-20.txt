@@ -1,0 +1,25 @@
+TITLE=Most Successful Week for MKDD Since 2 Years?? 
+DATE=November 30th, 2026
+
+SECTION=Speedruns
+SUBTITLE=Mario Kart: Double Dash!!
+TEXT=5 new PRs and tied for 7th overall.
+TEXT=2 PRs on DK Mountain both being 50hz WRs, 1:41.990 for 6th overall and Flap 33.096 ranked 5th. 
+TEXT=2 PRs on Bowsers Castle, 2:16.550 ranked 5th and 44.581 also ranked 5th plus those are 2 new god+10s i never had before. now have 16/32 half way there.
+TEXT=Cut 40 spots in AF most i cut in a week for a long time.
+
+
+SECTION=Game Completion
+SUBTITLE=Hollow Knight
+TEXT=Now at 61/63 Achievements
+TEXT=Beat the Pantheons and Banished the Grimm Troupe. Just have the speedrun achievements left
+
+SECTION=Terraria
+TEXT=Started playthrough of Terraria which i last played with some friends back in spring.
+TEXT=No new achievements yet but should be some soon. Sitting at 39/137 achievements
+
+
+SECTION=This Weeks Plans
+TEXT=Work on Link to the Past video. (i need to stop procrastinating 3x).
+TEXT=MKDD idk what tracks
+TEXT=Hollow Knight, ARK, Schedule 1 and Terraria.
