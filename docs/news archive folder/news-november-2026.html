@@ -168,6 +168,7 @@
         <!-- Content Area -->
         <div class="content">
 
+                <div class="message-box-5" id="news-20"></div>
                 <div class="message-box-5" id="news-19"></div>
                 <div class="message-box-5" id="news-18"></div>
                 <div class="message-box-5" id="news-17"></div>  
@@ -278,6 +279,7 @@ async function loadNews(file, elementID) {
 
     document.getElementById(elementID).innerHTML = html;
 }
+loadNews("news-20.txt", "news-20");
 loadNews("news-19.txt", "news-19");
 loadNews("news-18.txt", "news-18");
 loadNews("news-16.txt", "news-16");
