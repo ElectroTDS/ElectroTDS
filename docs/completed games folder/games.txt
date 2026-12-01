@@ -19,3 +19,4 @@ TUNIC | 2026-11-02 | TUNIC | PC | Steam | 16 | tunic.png
 The Legend of Zelda: Ocarina of Time Remake | 2026-11-10 | Zelda | Switch 2 | Nintendo | 17 | ootr.png
 Forza Horizon 6 | 2026-11-13 | Forza | PC | Steam | 18 | fh6.png
 Forza Horizon 6 | 2026-11-13 | Forza | PC | Xbox | 19 | fh6.png
+Hollow Knight | 2026-11-30 | Hollow Knight | PC | Steam | 20 | hk.png
