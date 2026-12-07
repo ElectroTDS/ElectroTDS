@@ -1,0 +1,22 @@
+TITLE=For Lack of a Better Name 
+DATE=December 7th, 2026
+
+SECTION=Speedruns
+SUBTITLE=Mario Kart: Double Dash!!
+TEXT=2 new PRs on Bowsers Castle.
+TEXT=2:16.412 3Lap ranked 4th, 44.509 Flap no new spots.
+
+SECTION=Game Completion
+SUBTITLE=Hollow Knight
+TEXT=Hollow Knight is now MASTERED!!
+TEXT=Got the last 2 achievements during a race.
+TEXT=Sad that this journey is over, Hollow Knight is one of the best games ive ever played. I might play this game again in the future just for fun and might try some mods as well.
+
+SECTION=Terraria
+TEXT=Now at 47/137 achievements.
+
+
+SECTION=This Weeks Plans
+TEXT=Work on Link to the Past video. (i need to stop procrastinating 4x).
+TEXT=MKDD BC for 2nd
+TEXT=ARK, Schedule 1 and Terraria.
