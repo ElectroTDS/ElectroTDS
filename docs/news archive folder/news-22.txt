@@ -1,0 +1,17 @@
+TITLE=When Motivation Dies Everything Dies
+DATE=December 14th, 2026
+
+SECTION=Speedruns
+SUBTITLE=Mario Kart: Double Dash!!
+TEXT=2 new PRs on Sherbet Land.
+TEXT=New 50hz World Record on 3Lap 1:13.681 very small improvement and no new ranks.
+TEXT=Flap 23.676 about 60ms cut but only for 1 spot but does give me 32 god+4s.
+
+SECTION=Terraria
+TEXT=Now at 50/137 achievements. only 3 this week, slowly progressing through this game.
+
+
+SECTION=This Weeks Plans
+TEXT=Work on Link to the Past video. (i did actually make a small bit of progress so thats somethin).
+TEXT=MKDD SL Flap
+TEXT=Schedule 1 and Terraria.
