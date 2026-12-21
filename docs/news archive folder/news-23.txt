@@ -1,0 +1,21 @@
+TITLE=My Dreams Are Weird Man
+DATE=December 21th, 2026
+
+SECTION=Speedruns
+SUBTITLE=Mario Kart: Double Dash!!
+TEXT=3 new PRs on Sherbet Land and Luigi Circuit.
+TEXT=New 50hz World Record on Sherbet Land 3Lap 1:13.631 no new ranks.
+TEXT=Also a 50hz World Record Sherbet Land Flap 23.654 very small cut but 3 spots is nice.
+TEXT=On Luigi Circuit got 24.151 Flap ranked 10th, 5 spot cut. Ill take it!!
+
+SECTION=Game Completion
+SUBTITLE=Terraria
+TEXT=Now at 51/137 achievements. only 1 this week, kinda trying to figure out things to do at the moment.
+
+SECTION=Video
+TEXT=Revised Script is almost done, should be getting this video out in January.
+
+SECTION=This Weeks Plans
+TEXT=Work on Link to the Past video.
+TEXT=MKDD SL 3Lap WR and LC.
+TEXT=Schedule 1 and Terraria.
