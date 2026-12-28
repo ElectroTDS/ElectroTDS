@@ -1,0 +1,22 @@
+TITLE=Last News Post of 2026
+DATE=December 28th, 2026
+
+SECTION=Speedruns
+SUBTITLE=Mario Kart: Double Dash!!
+TEXT=7 new PRs to report.
+TEXT=New 50hz World Record on Sherbet Land 3Lap 1:13.557 no new ranks, run had a few mistakes so should be getting a .4 soon.
+TEXT=2 PRs on Luigi Circuit 1:14.482 ranked 8th and Flap 24.098 ranked 4th.
+TEXT=2 PRs on Daisy Cruiser 1:36.172 ranked 7th and Flap 31.030 ranked 6th.
+TEXT=2 PRs on Baby Park 1:03.191 ranked 11th and 50hz PR on Flap 8.404 1ms improvement.
+
+SECTION=Game Completion
+SUBTITLE=Terraria
+TEXT=Now at 54/137 achievements. only 3 this week.
+
+SECTION=Video
+TEXT=Revised Script is done, will try to get recording done this week.
+
+SECTION=This Weeks Plans
+TEXT=Work on Link to the Past video.
+TEXT=MKDD SL 3Lap WR.
+TEXT=Schedule 1 and Terraria.
